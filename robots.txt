@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://berdieyev-eng.ru/sitemap.xml

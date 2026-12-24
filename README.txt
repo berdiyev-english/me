@@ -1,0 +1,1 @@
+v10.24: SEO, footer, analytics consent. Upload all files together. Counter 115575765; create reachGoal identifiers in Metrika manually. Webvisor disabled. No form submission tracking. Consent UI is not a substitute for privacy policy; review legal requirements before publishing. No PDF changes.
